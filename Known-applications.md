@@ -2,6 +2,7 @@ This page collates known applications that require a hash-to-curve operation, sp
 
 Random oracle encoding:
 - [OPAQUE](https://datatracker.ietf.org/doc/draft-krawczyk-cfrg-opaque/) and [VOPRF](https://datatracker.ietf.org/doc/draft-irtf-cfrg-voprf/)
+
 Nonuniform encoding:
 - [VRF](https://datatracker.ietf.org/doc/draft-irtf-cfrg-vrf/)
 - [CPace](https://datatracker.ietf.org/doc/draft-haase-cpace/)
